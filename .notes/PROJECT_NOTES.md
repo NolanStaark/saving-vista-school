@@ -2800,3 +2800,7 @@ embeddable/public. The untouched default title also suggests
 `.notes/apps-script/youtube-live-auto-public.gs` is still not deployed.
 Embedding can only be fixed on YouTube's side (Studio: Public + Allow
 embedding, or deploy that script), not in site code.
+- Follow-up: phones kept the cached old style.css (the new button showed
+  unstyled), so meetings.html / es/meetings.html now link
+  `style.css?v=20261208`. Bump that value whenever style.css changes for
+  these pages; other pages still link plain style.css.
