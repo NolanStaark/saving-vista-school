@@ -83,8 +83,37 @@
     </svg>
     <h1>Reuniones</h1>
     <p>Vea en vivo las reuniones de nuestra Junta Directiva y las reuniones comunitarias &mdash; sin necesidad de iniciar sesión ni de una aplicación. ¿No puede verla en vivo? Cada reunión queda archivada más abajo.</p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="https://www.youtube.com/channel/UCHQm4-6afwqsh05cSY05pLw/live" target="_blank" rel="noopener" aria-label="Ver la reunión en vivo en YouTube (se abre en una pestaña nueva)"><span class="live-dot" aria-hidden="true"></span>Ver en Vivo en YouTube</a>
+    </div>
   </div>
 </div>
+
+<section id="live-stream">
+  <div class="container">
+    <h2>Transmisión en Vivo</h2>
+    <p class="live-stream-intro">Las reuniones se transmiten en vivo en nuestro canal de YouTube. El botón Ver en Vivo siempre abre la transmisión actual en YouTube (o en la aplicación de YouTube en teléfonos), sin necesidad de iniciar sesión. El reproductor de abajo también funciona cuando YouTube lo permite; si dice que el video no está disponible, use el botón.</p>
+    <p class="live-stream-cta"><a class="btn-primary" href="https://www.youtube.com/channel/UCHQm4-6afwqsh05cSY05pLw/live" target="_blank" rel="noopener" aria-label="Ver la reunión en vivo en YouTube (se abre en una pestaña nueva)"><span class="live-dot" aria-hidden="true"></span>Ver en Vivo en YouTube</a></p>
+
+    <div class="video-embed">
+      <iframe
+        src="https://www.youtube.com/embed/live_stream?channel=UCHQm4-6afwqsh05cSY05pLw"
+        title="Reunión en Vivo de Saving Vista School"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+      </iframe>
+      <div id="live-placeholder" class="live-placeholder">
+        <div>
+          <strong>No hay transmisión en vivo actualmente</strong>
+          <span id="live-placeholder-next">Vuelva a revisar durante una reunión programada de la Junta Directiva o una reunión comunitaria.</span>
+          <button type="button" id="live-placeholder-show" class="live-placeholder-show">Intentar con el reproductor</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
 
 <section class="alt">
   <div class="container">
@@ -156,33 +185,6 @@
       </table>
     </div>
     <p id="current-year-townhall-empty" class="empty-state" hidden>Aún no se han publicado fechas de reuniones comunitarias para este año escolar.</p>
-  </div>
-</section>
-
-<section>
-  <div class="container">
-    <h2>Transmisión en Vivo</h2>
-
-    <div class="video-embed">
-      <iframe
-        src="https://www.youtube.com/embed/live_stream?channel=UCHQm4-6afwqsh05cSY05pLw"
-        title="Reunión en Vivo de Saving Vista School"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        referrerpolicy="strict-origin-when-cross-origin"
-        allowfullscreen>
-      </iframe>
-      <div id="live-placeholder" class="live-placeholder">
-        <div>
-          <strong>No hay transmisión en vivo actualmente</strong>
-          <span id="live-placeholder-next">Vuelva a revisar durante una reunión programada de la Junta Directiva o una reunión comunitaria.</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- Enlace de respaldo: abre la página en vivo del canal directamente en YouTube. -->
-    <p style="text-align:center; margin-top:16px;">
-      <a class="btn-outline" href="https://www.youtube.com/channel/UCHQm4-6afwqsh05cSY05pLw/live" target="_blank" rel="noopener">Ver en YouTube</a>
-    </p>
   </div>
 </section>
 
@@ -371,6 +373,16 @@
     return d;
   }
 
+  // Lets a visitor uncover the player even outside the expected meeting
+  // window (meeting ran long, started off-schedule, etc.).
+  var showPlayerBtn = document.getElementById('live-placeholder-show');
+  if (showPlayerBtn) {
+    showPlayerBtn.addEventListener('click', function () {
+      var ph = document.getElementById('live-placeholder');
+      if (ph) ph.hidden = true;
+    });
+  }
+
   function updateLiveStreamPlaceholder(data) {
     var placeholder = document.getElementById('live-placeholder');
     var nextEl = document.getElementById('live-placeholder-next');
@@ -385,7 +397,7 @@
 
     var now = new Date();
     var BEFORE_MS = 15 * 60 * 1000;
-    var AFTER_MS = 3 * 60 * 60 * 1000;
+    var AFTER_MS = 4 * 60 * 60 * 1000;   // ...through 4 hours after the scheduled start (board meetings can run long)
 
     var isLikelyLive = candidates.some(function (c) {
       var diff = now - c.start;

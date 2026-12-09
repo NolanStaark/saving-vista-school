@@ -2780,3 +2780,23 @@ Vista - Letters not yet in Letters folder"), which brings the count to 28
 under the current rule. Hale's stays out of the Letters folder (DO NOT
 PUBLISH). Emily Smith's copy lacks her embedded turnover graph; upload the
 original .docx to the Letters folder before ever publishing it.
+
+## Live stream moved to top of Meetings page (Dec 8, 2026)
+
+Parents couldn't find the live link during the Dec 8 board meeting: the Live
+Stream section sat 4th (under two long tables) and the only YouTube link was
+a small outline button under a player that looked watchable but wasn't.
+Changes (meetings.html + es/meetings.html + style.css):
+- Live Stream section is now the first section (`id="live-stream"`).
+- Primary "Watch Live on YouTube" / "Ver en Vivo en YouTube" button (pulsing
+  dot, channel /live URL) in the page header AND above the player; old
+  bottom outline button removed. Short intro text says to use the button if
+  the player says unavailable.
+- Overlay window extended 3h -> 4h after start; overlay has a "Try the
+  player anyway" button that hides it.
+Why the player itself still didn't play: that night's stream (gAOy6b5XVQc,
+still titled "Saving Vista School is live!") failed YouTube oEmbed, i.e. not
+embeddable/public. The untouched default title also suggests
+`.notes/apps-script/youtube-live-auto-public.gs` is still not deployed.
+Embedding can only be fixed on YouTube's side (Studio: Public + Allow
+embedding, or deploy that script), not in site code.
