@@ -1,14 +1,16 @@
 {
   "source": "https://calendar.google.com/calendar/ical/vistautah.com_848rd4r1ssm1rkme3mnr3ke9h4%40group.calendar.google.com/public/basic.ics",
   "board_page_source": "https://www.vistautah.com/board-meetings",
-  "updated_at": "2026-12-27T18:22:33Z",
+  "updated_at": "2026-12-28T23:13:37Z",
   "next_board": {
     "type": "board",
     "summary": "Vista Board Meeting",
+    "date": "2026-12-28",
+    "display_date": "December 28, 2026",
     "label": null,
-    "date": "2027-01-26",
-    "display_date": "January 26, 2027",
-    "time": "6:00 PM"
+    "agenda_url": "https://drive.google.com/file/d/1N7vAOD_MRNV1lin8uIFH2bI8chVzgSKR/view?usp=sharing",
+    "minutes_url": null,
+    "recording_url": null
   },
   "next_townhall": null,
   "current_year_board_meetings": [
@@ -67,6 +69,14 @@
       "agenda_url": "https://drive.google.com/file/d/1qKejhiwVc3VK2KeluQOx5IDxYOmA_hsK/view?usp=sharing",
       "minutes_url": "https://drive.google.com/file/d/1fTC_RJ-GsSfTyMCoX-2xQGhzQZjf3aml/view?usp=sharing",
       "recording_url": "https://drive.google.com/file/d/1U46NKAWAT0lY5bwGuQbjnUW4dgIc5-Jp/view?usp=sharing"
+    },
+    {
+      "date": "2026-12-28",
+      "display_date": "December 28, 2026",
+      "label": null,
+      "agenda_url": "https://drive.google.com/file/d/1N7vAOD_MRNV1lin8uIFH2bI8chVzgSKR/view?usp=sharing",
+      "minutes_url": null,
+      "recording_url": null
     }
   ],
   "current_year_townhall_meetings": [
