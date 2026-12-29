@@ -2821,3 +2821,6 @@ wording, org chart (image patched with PIL: Giles as Executive Director, Deputy
 Director "Not confirmed"; caption and alt text match), policies contact card
 (EN + ES). Left alone: "Why This Site Exists" ("As of October 2026, the board
 hasn't taken formal action") -- Russ to decide.
+
+Parent survey callout removed from both home pages Dec 28, 2026: Vista emailed
+Nov 1, 2026 that the survey closed the next day.
