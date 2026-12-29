@@ -2804,3 +2804,15 @@ embedding, or deploy that script), not in site code.
   unstyled), so meetings.html / es/meetings.html now link
   `style.css?v=20261208`. Bump that value whenever style.css changes for
   these pages; other pages still link plain style.css.
+
+## Leadership change: Blasko out, Christine Giles in (Dec 28, 2026) -- FLAG FOR OTHER CHATS
+
+Per Russ: Blasko is no longer Executive Director; Christine Giles is the new
+PERMANENT (not interim) Executive Director. First name is Christine, per
+vistautah.com. We have no separation terms and no reason for the departure:
+never state or imply one unless officially released. The Dec 28 agenda is the
+only document in hand; it shows what was scheduled, not how the board voted.
+Updated: notice above the survey callout on both home pages, "former" title
+wording, org chart caption (image itself unchanged), policies contact card
+(EN + ES). Left alone: "Why This Site Exists" ("As of October 2026, the board
+hasn't taken formal action") -- Russ to decide.
