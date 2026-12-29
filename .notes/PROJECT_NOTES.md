@@ -2813,6 +2813,7 @@ vistautah.com. We have no separation terms and no reason for the departure:
 never state or imply one unless officially released. The Dec 28 agenda is the
 only document in hand; it shows what was scheduled, not how the board voted.
 Updated: notice above the survey callout on both home pages, "former" title
-wording, org chart caption (image itself unchanged), policies contact card
+wording, org chart (image patched with PIL: Giles as Executive Director, Deputy
+Director "Not confirmed"; caption and alt text match), policies contact card
 (EN + ES). Left alone: "Why This Site Exists" ("As of October 2026, the board
 hasn't taken formal action") -- Russ to decide.
