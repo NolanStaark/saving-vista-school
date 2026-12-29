@@ -378,7 +378,7 @@ fetch('../assets/data/meetings.json')
     if (!next) return;
     var label = next.type === 'board' ? 'Reunión de la Junta' : 'Reunión Comunitaria';
     var el = document.getElementById('home-next-meeting');
-    el.innerHTML = 'Próxima ' + label + ': ' + next.display_date + ' a las ' + next.time +
+    el.innerHTML = 'Próxima ' + label + ': ' + next.display_date + (next.time ? ' a las ' + next.time : '') +
       ' &mdash; <a href="meetings.html">detalles&nbsp;&rarr;</a>';
     el.hidden = false;
   })

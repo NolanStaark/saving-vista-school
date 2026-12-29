@@ -392,7 +392,7 @@ fetch('assets/data/meetings.json')
     if (!next) return;
     var label = next.type === 'board' ? 'Board Meeting' : 'Town Hall Meeting';
     var el = document.getElementById('home-next-meeting');
-    el.innerHTML = 'Next ' + label + ': ' + next.display_date + ' at ' + next.time +
+    el.innerHTML = 'Next ' + label + ': ' + next.display_date + (next.time ? ' at ' + next.time : '') +
       ' &mdash; <a href="meetings.html">details&nbsp;&rarr;</a>';
     el.hidden = false;
   })
