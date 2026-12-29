@@ -2812,6 +2812,10 @@ PERMANENT (not interim) Executive Director. First name is Christine, per
 vistautah.com. We have no separation terms and no reason for the departure:
 never state or imply one unless officially released. The Dec 28 agenda is the
 only document in hand; it shows what was scheduled, not how the board voted.
+Org chart per vistautah.com (checked Dec 28, 2026): Tara Boyer replaces Katelynn
+George (gone, per Russ) as Title 1 Coordinator; Cori Fix (SPED Director, also in
+the original board chart) replaces Alicia Hutchinson, who is still listed as SPED
+Coordinator. Vista's own page still showed Blasko as director that night.
 Updated: notice above the survey callout on both home pages, "former" title
 wording, org chart (image patched with PIL: Giles as Executive Director, Deputy
 Director "Not confirmed"; caption and alt text match), policies contact card
